@@ -1,0 +1,6 @@
+{
+  "name": "RailQueue DSA — Railway Reservation Waiting List System",
+  "description": "Interactive Railway Reservation Waiting List System with live Singly Linked List and FIFO Queue visualizer, menu-driven console simulator, complete modular C++ source code, complexity analysis, and viva guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
